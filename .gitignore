@@ -6,3 +6,7 @@ checkpoint-830/
 model/*
 app/aux_fun/data/model/best_model.zip
 best_model/
+
+# Archivos de entorno con valores reales (no versionar)
+.env.*
+!.env.example
